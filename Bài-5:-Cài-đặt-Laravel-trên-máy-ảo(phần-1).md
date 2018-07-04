@@ -20,6 +20,7 @@ Settings->network->adapter2->tích enables
 Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 
 ***CentOS là hệ điều hành ko giao diện vì vậy mới đầu chỉ sử dụng được bàn phím***
+
 ***Phím ctrl sẽ giúp điều khiển con trỏ chuột ra và vào máy ảo vs máy thật***
 
 - Chọn file iso ấn Enter
