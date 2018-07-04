@@ -9,8 +9,21 @@ Bước 2 : Tạo một phiên bản máy ảo trên virtualbox
 
 [link hướng dẫn](http://vforum.vn/diendan/showthread.php?79887-Huong-dan-su-dung-may-ao-VirtualBox-toan-tap)
 
-Bước 3 : Cài đặt hệ điều hành không giao diện CentOS ở phần Settings
+Bước 3 : Cấu hình hệ điều hành không giao diện CentOS ở phần Settings
 
 Settings->General->type : Linux , version : Red Hat (64bit) 
 
+Settings->network->adapter2->tích enables
+
 [link down CentOS](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1804.iso)
+
+Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
+
+***CentOS là hệ điều hành ko giao diện vì vậy mới đầu chỉ sử dụng được bàn phím***
+***Phím ctrl sẽ giúp điều khiển con trỏ chuột ra và vào máy ảo vs máy thật***
+
+- Chọn file iso ấn Enter
+- Chọn cento 7(cái đầu tiên dồi ấn Enter)
+- Chọn Continue
+- Chọn BeginTransacsion
+- Chọn setpassword và điền password. Chọn Done 
