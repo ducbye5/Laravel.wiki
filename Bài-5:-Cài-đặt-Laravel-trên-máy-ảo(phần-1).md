@@ -1,4 +1,4 @@
-***Set up Laravel ***
+# Set up Laravel
 
 
 Bước 1 : Cài đặt Vitualbox
