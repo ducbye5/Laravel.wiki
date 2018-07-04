@@ -28,3 +28,6 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 - Chọn Continue
 - Chọn BeginTransacsion
 - Chọn setpassword và điền password. Chọn Done 
+- Chọn Reboot sau khi cài đặt thành công
+- Chọn dòng 7 (core)
+- Login : root , password thì điền cái mà nãy mình setuppassword(phần này sẽ ko hiển thị gì cả gõ đúng pass thì sẽ dc chuyển tiếp)
