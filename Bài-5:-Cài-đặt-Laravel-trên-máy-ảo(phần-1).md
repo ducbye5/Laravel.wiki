@@ -24,9 +24,10 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 ***Phím ctrl sẽ giúp điều khiển con trỏ chuột ra và vào máy ảo vs máy thật***
 
 - Chọn file iso ấn Enter
-- Chọn cento 7(cái đầu tiên dồi ấn Enter)
+- Chọn centos 7(cái đầu tiên dồi ấn Enter)
 - Chọn Continue
-- Chọn BeginTransacsion
+- Chọn Installation Destination dồi chọn Done
+- Chọn Begin Installation
 - Chọn setpassword và điền password. Chọn Done 
 - Chọn Reboot sau khi cài đặt thành công
 - Chọn dòng 7 (core)
