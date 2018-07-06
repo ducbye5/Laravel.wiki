@@ -36,7 +36,12 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 - Lưu lại IP của máy ảo ở dòng Inet gần cuối ví dụ 1 địa chỉ như sau 192.168.56.101
 - Cài đặt MobaXterm [link down](https://mobaxterm.mobatek.net/download-home-edition.html)
 - Mở MobaXterm . Chọn Session -> SSH -> gõ cái địa chỉ IP trên vào để thao tác trong SentOs thông qua màn hình của MobaXterm
+- Gõ tài khoản login . default là root nếu bạn ko setup thêm các account khác ở phần trước
+- Gõ 2 lệnh sau để thông luồng 
+   + dhclient
+   + setenforce 0
 
 Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
 
-- 
+- Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3
+- [Link hướng dẫn tải php7.2](https://www.cyberciti.biz/faq/how-to-install-php-7-2-on-centos-7-rhel-7/)
