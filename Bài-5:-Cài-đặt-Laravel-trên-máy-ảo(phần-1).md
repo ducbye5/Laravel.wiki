@@ -43,5 +43,15 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 
 Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
 
-- Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3
-- [Link hướng dẫn tải php7.2](https://www.cyberciti.biz/faq/how-to-install-php-7-2-on-centos-7-rhel-7/)
+***Note: Cài đặt môi trường mà lỗi hoặc ko đúng version thì các bạn remote hết cài lại nhé .Trường hợp bí quá thì làm lại từ bước 1 nhé 👎***
+- Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3 . Hướng dẫn cài php 7.2
+   + sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+   + sudo yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+   + sudo yum install yum-utils
+   + sudo subscription-manager repos --enable=rhel-7-server-optional-rpms
+   + sudo yum-config-manager --enable remi-php72
+   + sudo yum update
+   + sudo yum search php72 | more
+   + sudo yum install php72 php72-php-fpm php72-php-gd php72-php-json php72-php-mbstring php72-php-mysqlnd php72-php-xml php72-php-xmlrpc php72-php-opcache
+   + [Link tham khảo](https://www.cyberciti.biz/faq/how-to-install-php-7-2-on-centos-7-rhel-7/)
+- 
