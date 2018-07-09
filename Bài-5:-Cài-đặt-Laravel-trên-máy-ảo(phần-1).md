@@ -54,4 +54,5 @@ Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
    + Ngix : 
 - Cài đặt Database . Ở đây mình dùng MariaDB
    + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' -> gõ ':q' 
-   + Làm theo các bước tiếp theo (link hướng dẫn)[https://www.tecmint.com/install-mariadb-in-centos-7/]
+   + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
+   + Mạng yếu quá có thể đọc cái này [link](https://downloads.mariadb.org/mariadb/repositories/#mirror=nethub&distro=CentOS&distro_release=centos7-amd64--centos7&version=10.3)
