@@ -49,4 +49,9 @@ Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
    + yum install mod_php72w php72w-opcache
    + yum install -y php72w php72w-curl php72w-common php72w-cli php72w-mysql php72w-mbstring php72w-fpm php72w-xml php72w-pdo php72w-zip
    + [Link tham khảo](https://www.cyberciti.biz/faq/how-to-install-php-7-2-on-centos-7-rhel-7/)
-- 
+- Cài đặt Apache or Ngix
+   + Apache : yum install httpd
+   + Ngix : 
+- Cài đặt Database . Ở đây mình dùng MariaDB
+   + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' -> gõ ':q' 
+   + Làm theo các bước tiếp theo (link hướng dẫn)[https://www.tecmint.com/install-mariadb-in-centos-7/]
