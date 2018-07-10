@@ -60,4 +60,5 @@ Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
    + Nên để down source laravel thừ trong thư mục src/www/html thay vì như hướng dẫn là src/www
    + Nếu chay local thì nên tắt tường lửa [link](https://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/)
    + Config lại apache or ngix [link](https://www.rosehosting.com/blog/install-laravel-on-centos-7/)
+
 ***Trong quá trình cài gặp vài lỗi nhỏ thì các bạn tự fix***
