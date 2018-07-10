@@ -57,3 +57,7 @@ Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
    + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
    + Không muốn thao tác trên màn hình Vim thì có thể làm theo hướng dẫn này [link](https://downloads.mariadb.org/mariadb/repositories/#mirror=nethub&distro=CentOS&distro_release=centos7-amd64--centos7&version=10.3)
 - Cài đặt Laravel [link](https://tecadmin.net/install-laravel-framework-on-centos/)
+   + Nên để down source laravel thừ trong thư mục src/www/html thay vì như hướng dẫn là src/www
+   + Nếu chay local thì nên tắt tường lửa [link](https://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/)
+   + Config lại apache or ngix [link](https://www.rosehosting.com/blog/install-laravel-on-centos-7/)
+***Trong quá trình cài gặp vài lỗi nhỏ thì các bạn tự fix***
