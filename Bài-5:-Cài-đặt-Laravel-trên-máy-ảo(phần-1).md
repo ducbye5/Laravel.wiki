@@ -41,7 +41,7 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
    + dhclient
    + setenforce 0
 
-Bước 5 : Cài đặt Laravel 5.6 trên  SentOs
+Bước 5 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp mà cài sử dụng Vagrant thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
 
 ***Note: Cài đặt môi trường mà lỗi hoặc ko đúng version thì các bạn remote hết cài lại nhé .Trường hợp bí quá thì làm lại từ bước 1 nhé 👎***
 - Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3 . Hướng dẫn cài php 7.2
