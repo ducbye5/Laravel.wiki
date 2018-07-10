@@ -13,7 +13,7 @@ Bước 3 : Cấu hình hệ điều hành không giao diện CentOS ở phần 
 
 Settings->General->type : Linux , version : Red Hat (64bit) 
 
-Settings->network->adapter2->tích enables,attached to : Host-only Adapter
+Settings->network->adapter2->tích enables ; attached to : Host-only Adapter ; Name : chọn cái ko có #2
 
 [link down CentOS](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1804.iso)
 
@@ -32,7 +32,10 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 - Chọn Reboot sau khi cài đặt thành công
 - Chọn dòng 7 (core)
 - Login : root , password thì điền cái mà nãy mình setuppassword(phần này sẽ ko hiển thị gì cả gõ đúng pass thì sẽ dc chuyển tiếp)
-- Gõ ip addr(xem ip của máy ảo)
+- Gõ ip addr(xem ip của máy ảo). Nếu ko hiện thì gõ lần lượt như sau : 
+   + cd /etc/sysconfig/
+   + ls
+   + network
 - Lưu lại IP của máy ảo ở dòng Inet gần cuối ví dụ 1 địa chỉ như sau 192.168.56.101
 - Cài đặt MobaXterm [link down](https://mobaxterm.mobatek.net/download-home-edition.html)
 - Mở MobaXterm . Chọn Session -> SSH -> gõ cái địa chỉ IP trên vào để thao tác trong SentOs thông qua màn hình của MobaXterm
