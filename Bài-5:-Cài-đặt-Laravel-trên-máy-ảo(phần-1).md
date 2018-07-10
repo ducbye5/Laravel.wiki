@@ -37,7 +37,7 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 - Cài đặt MobaXterm [link down](https://mobaxterm.mobatek.net/download-home-edition.html)
 - Mở MobaXterm . Chọn Session -> SSH -> gõ cái địa chỉ IP trên vào để thao tác trong SentOs thông qua màn hình của MobaXterm
 - Gõ tài khoản login . default là root nếu bạn ko setup thêm các account khác ở phần trước
-- Gõ 2 lệnh sau để thông luồng 
+- Gõ 2 lệnh sau để thông luồng (Khi đang cài mà tắt đi sau đó mở lại để cài tiếp thì vẫn cần chạy 2 lệnh này)
    + dhclient
    + setenforce 0
 
