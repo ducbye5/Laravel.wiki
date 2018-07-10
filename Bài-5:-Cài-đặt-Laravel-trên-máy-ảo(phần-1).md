@@ -35,7 +35,10 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
 - Gõ ip addr(xem ip của máy ảo). Nếu ko hiện thì gõ lần lượt như sau : 
    + cd /etc/sysconfig/
    + ls
-   + network
+   + network-scripts
+   + ifcfg-enp0s8
+   + ONBOOT=yes
+   + poweroff . Mở lại và tiếp tục
 - Lưu lại IP của máy ảo ở dòng Inet gần cuối ví dụ 1 địa chỉ như sau 192.168.56.101
 - Cài đặt MobaXterm [link down](https://mobaxterm.mobatek.net/download-home-edition.html)
 - Mở MobaXterm . Chọn Session -> SSH -> gõ cái địa chỉ IP trên vào để thao tác trong SentOs thông qua màn hình của MobaXterm
