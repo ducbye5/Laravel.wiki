@@ -74,7 +74,7 @@ Bước 5 : Cài đặt môi trường
 Bước 6 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng Vagrant để tạo 1 box môi trường thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
 
 - Cài đặt Laravel [link](https://tecadmin.net/install-laravel-framework-on-centos/)
-   + Nên để down source laravel thừ trong thư mục src/www/html thay vì như hướng dẫn là src/www
+   + Nên để down source laravel trong thư mục src/www/html thay vì như hướng dẫn là src/www
    + Nếu chay local thì nên tắt tường lửa [link](https://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/)
    + Config lại apache or ngix [link->xem ở mục 8,9](https://www.rosehosting.com/blog/install-laravel-on-centos-7/)
      + Hướng dẫn trên xài 'nano' còn của mình đang xài là 'vi' nhé
