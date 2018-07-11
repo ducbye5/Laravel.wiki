@@ -18,5 +18,7 @@ Bước 3 : Cài đặt môi trường. Tham khảo bài trước
 - apache or ngix
 - mariaDB
 
-Bước 4 : Tạo các box để sử dụng cho máy khác
+Bước 4 : Share folder project giữa máy ảo và máy thật
+
+- vagrant rsync-auto(Mở command khác để thao tác sau khi gõ lệnh này)
   
