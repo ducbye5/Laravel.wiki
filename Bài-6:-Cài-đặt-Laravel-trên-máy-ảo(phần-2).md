@@ -21,4 +21,6 @@ Bước 3 : Cài đặt môi trường. Tham khảo bài trước
 Bước 4 : Share folder project giữa máy ảo và máy thật
 
 - vagrant rsync-auto(Mở command khác để thao tác sau khi gõ lệnh này)
+- đường dẫn project phải sửa lại thành đường dẫn mới từ file share ở trên máy ảo(xem lại bước 5 )
+
   
