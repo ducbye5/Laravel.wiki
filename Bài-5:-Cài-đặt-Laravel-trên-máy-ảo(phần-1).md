@@ -60,7 +60,7 @@ Bước 5 : Cài đặt môi trường
    + Apache : yum install httpd
    + Ngix : 
 - Cài đặt Database . Ở đây mình dùng MariaDB
-   + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' -> Esc -> gõ ':q' -> Enter
+   + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' ->(sau đó chèn cả đoạn code đường dẫn )-> Esc -> gõ ':wq' -> Enter
    + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
    + Không muốn thao tác trên màn hình Vim thì có thể làm theo hướng dẫn này [link](https://downloads.mariadb.org/mariadb/repositories/#mirror=nethub&distro=CentOS&distro_release=centos7-amd64--centos7&version=10.3)
    + Nếu mấy đoạn đường dẫn ở mấy file trên mà chạy vẫn ra lỗi download do mạng chậm thì có thể dùng đoạn code sau 
