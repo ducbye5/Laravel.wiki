@@ -47,7 +47,7 @@ Bước 4 : Chạy máy ảo mới tạo để cài đặt CentOs
    + dhclient
    + setenforce 0
 
-Bước 5 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng Vagrant để tạo 1 box môi trường thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
+Bước 5 : Cài đặt môi trường
 
 ***Note: Cài đặt môi trường mà lỗi hoặc ko đúng version thì các bạn remote hết cài lại nhé .Trường hợp bí quá thì làm lại từ bước 1 nhé 👎***
 - Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3 . Hướng dẫn cài php 7.2
@@ -62,6 +62,9 @@ Bước 5 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng 
    + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' -> Esc -> gõ ':q' -> Enter
    + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
    + Không muốn thao tác trên màn hình Vim thì có thể làm theo hướng dẫn này [link](https://downloads.mariadb.org/mariadb/repositories/#mirror=nethub&distro=CentOS&distro_release=centos7-amd64--centos7&version=10.3)
+
+Bước 6 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng Vagrant để tạo 1 box môi trường thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
+
 - Cài đặt Laravel [link](https://tecadmin.net/install-laravel-framework-on-centos/)
    + Nên để down source laravel thừ trong thư mục src/www/html thay vì như hướng dẫn là src/www
    + Nếu chay local thì nên tắt tường lửa [link](https://www.liquidweb.com/kb/how-to-stop-and-disable-firewalld-on-centos-7/)
