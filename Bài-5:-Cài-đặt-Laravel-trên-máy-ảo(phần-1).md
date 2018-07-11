@@ -51,6 +51,7 @@ Bước 5 : Cài đặt môi trường
 
 ***Note: Cài đặt môi trường mà lỗi hoặc ko đúng version thì các bạn remote hết cài lại nhé .Trường hợp bí quá thì làm lại từ bước 1 nhé 👎***
 - Truy cập trang của Laravel và chọn version các bạn muốn cài và để ý các điều kiện cài. Ví dụ như mình cài bản 5.6 thì yếu cầu php=>7.1.3 . Hướng dẫn cài php 7.2
+   + yum install epel-release
    + rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
    + yum install mod_php72w php72w-opcache
    + yum install -y php72w php72w-curl php72w-common php72w-cli php72w-mysql php72w-mbstring php72w-fpm php72w-xml php72w-pdo php72w-zip
