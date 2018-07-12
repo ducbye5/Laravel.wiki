@@ -28,7 +28,11 @@ Bước 5 : Cài phpadmin
 
 - Cài phpadmin phù hợp với phiên bản php đang cài (của mình là 7.2). [Xem lại bài trước](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))
 - Nếu không cài được thì ta sẽ import file .sql lên DB từ command
-  +
+  + mysql -u root -p
+  + CREATE DATABASE mynewdatabase;
+  + sudo mysql -u root -p mynewdatabase < mydatabase.sql (file .sql phải đặt trong thư mục của project vì project dc chia sẻ giữa máy thật và ảo)
+  + [link tham khảo](https://websiteforstudents.com/export-import-mysql-mariadb-databases-ubuntu-17-04-17-10/)
+ 
 
 
 
