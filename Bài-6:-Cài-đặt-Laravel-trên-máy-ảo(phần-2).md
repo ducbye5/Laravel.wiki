@@ -35,6 +35,18 @@ Bước 5 : Cài phpadmin
   + [link tham khảo](https://websiteforstudents.com/export-import-mysql-mariadb-databases-ubuntu-17-04-17-10/)
 - Chạy project. Nếu gặp lỗi SQL : *SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES) * thì làm như sau
   + để cập nhật password -> Enter  -> Y -> Y -> Y -> Y -> Y 
+- Link hướng dẫn sử udngj mariaDB từ command
+  + [link 1](https://www.tecmint.com/learn-mysql-mariadb-for-beginners/)
+  + [link 2](https://www.tecmint.com/learn-mysql-mariadb-advance-functions-sql-queries/)
+  + [link 3](https://www.tecmint.com/mysqladmin-commands-for-database-administration-in-linux/)
+ 
+Bước 6 : Share gói môi trường vừa cài cho máy khác
+
+- vagrant package --base my-virtual-machine
+- Copy file .box sang thư mục khác và mở cmd lên -> vagrant box add [name mới] test.box
+- vagrant up
+
+*Cấu hình lại đường dẫn project . Xem lại từ [Bài 5]() *
   
 
 
