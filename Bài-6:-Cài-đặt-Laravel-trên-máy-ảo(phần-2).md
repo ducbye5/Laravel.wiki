@@ -33,7 +33,9 @@ Bước 5 : Cài phpadmin
   + CREATE DATABASE mynewdatabase;
   + sudo mysql -u root -p mynewdatabase < mydatabase.sql (file .sql phải đặt trong thư mục của project vì project dc chia sẻ giữa máy thật và ảo)
   + [link tham khảo](https://websiteforstudents.com/export-import-mysql-mariadb-databases-ubuntu-17-04-17-10/)
- 
+- Chạy project. Nếu gặp lỗi SQL : *SQLSTATE[28000] [1045] Access denied for user 'root'@'localhost' (using password: YES) * thì làm như sau
+  + để cập nhật password -> Y -> Y -> Y -> Y -> Y 
+  
 
 
 
