@@ -81,7 +81,7 @@ Bước 5 : Cài đặt môi trường
    + systemctl start mariadb
    + systemctl enable mariadb
    + systemctl status mariadb
-   + mysql_secure_installation -> N -> Y -> Y -> Y -> Y
+   + mysql_secure_installation -> Enter -> N -> Y -> Y -> Y -> Y
    + mysql -V
    + mysqld --print-defaults
    + mysql -u root -p
