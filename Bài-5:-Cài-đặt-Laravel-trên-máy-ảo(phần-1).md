@@ -61,7 +61,6 @@ Bước 5 : Cài đặt môi trường
    + Ngix : 
 - Cài đặt Database . Ở đây mình dùng MariaDB
    + vi /etc/yum.repos.d/MariaDB.repo -> ấn 'I' ->(sau đó chèn cả đoạn code đường dẫn )-> Esc -> gõ ':wq' -> Enter
-   + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
    + Không muốn thao tác trên màn hình Vim thì có thể làm theo hướng dẫn này [link](https://downloads.mariadb.org/mariadb/repositories/#mirror=nethub&distro=CentOS&distro_release=centos7-amd64--centos7&version=10.3)
    + Nếu mấy đoạn đường dẫn ở mấy file trên mà chạy vẫn ra lỗi download do mạng chậm thì có thể dùng đoạn code sau 
 
@@ -70,6 +69,8 @@ Bước 5 : Cài đặt môi trường
          baseurl = https://mirrors.tuna.tsinghua.edu.cn/mariadb/yum/10.2/centos7-amd64
          gpgkey=https://mirrors.tuna.tsinghua.edu.cn/mariadb/yum//RPM-GPG-KEY-MariaDB
          gpgcheck=1
+
+   + Làm theo các bước tiếp theo [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
 
 Bước 6 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng Vagrant để tạo 1 box môi trường thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
 
