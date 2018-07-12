@@ -22,6 +22,13 @@ Bước 4 : Share folder project giữa máy ảo và máy thật
 
 - vagrant rsync-auto(Mở command khác để thao tác sau khi gõ lệnh này)
 - đường dẫn project phải sửa lại thành đường dẫn mới từ file share ở trên máy ảo(xem lại bước 6 [bài trước](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1)) )
+- Thêm đoạn code này 'Require all granted' trong phần </Directory>  ở [mục 6 trong này](https://tecadmin.net/install-laravel-framework-on-centos/)
+
+Bước 5 : Cài phpadmin 
+
+- Cài phpadmin phù hợp với phiên bản php đang cài (của mình là 7.2). Xem lại bài trước
+- Nếu không cài được thì ta sẽ import file .sql lên DB từ command
+  +
 
 
 
