@@ -1,4 +1,4 @@
-# Set up Laravel
+# Set up Laravel trực tiếp trên máy ảo. Trường hợp sử dụng vagrant thì xem bài 6
 
 
 Bước 1 : Cài đặt Vitualbox
@@ -90,7 +90,7 @@ Bước 5 : Cài đặt môi trường
    + exit;
    + [link hướng dẫn](https://www.tecmint.com/install-mariadb-in-centos-7/)
 
-Bước 6 : Cài đặt Laravel 5.6 trên  SentOs (trường hợp  sử dụng Vagrant để tạo 1 box môi trường thì xem ở bài tiếp theo [Bài 6](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2)))
+Bước 6 : Cài đặt Laravel 5.6 trên  SentOs
 
 - Cài đặt Laravel [link -> 4,5,6 lưu ý cài đường dẫn cho đúng](https://tecadmin.net/install-laravel-framework-on-centos/)
    + Nên để down source laravel trong thư mục src/www/html thay vì như hướng dẫn là src/www
