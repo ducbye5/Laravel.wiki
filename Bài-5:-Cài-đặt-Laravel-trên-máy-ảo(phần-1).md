@@ -14,7 +14,7 @@ Bước 3 : Cấu hình hệ điều hành không giao diện CentOS ở phần 
 - Settings->General->type : Linux , version : Red Hat (64bit) 
 
 - Settings->network->adapter2->tích enables ; attached to : Host-only Adapter ; Name : Mặc định là cái #2 (trong trường hợp đến bước lấy IP máy ảo mà ko lấy dc thì sửa thành cái dưới )
-  + Trong trường hợp đổi mà vẫn ko lấy dc IP thì thử như sau : cd etc/sysconfig -> cd network-scripts -> cd ifcfg-enp0s8 -> sửa Onboot = yes -> poweroff
+  + Trong trường hợp đổi mà vẫn ko lấy dc IP thì thử như sau : cd etc/sysconfig -> cd network-scripts -> vi ifcfg-enp0s8 -> 'i' -> sửa ONBOOT = yes -> esc -> :wq -> poweroff
 
 - [link down CentOS](http://isoredirect.centos.org/centos/7/isos/x86_64/CentOS-7-x86_64-DVD-1804.iso)
 
