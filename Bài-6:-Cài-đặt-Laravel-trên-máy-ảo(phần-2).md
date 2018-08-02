@@ -26,8 +26,9 @@ Bước 4 : Share folder project giữa máy ảo và máy thật
 
 Bước 5 : Cài phpadmin 
 
-- Cài phpadmin phù hợp với phiên bản php đang cài (của mình là 7.2). [Xem lại bài trước](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))
-- Nếu không cài được thì ta sẽ import file .sql lên DB từ command
+- Cài phpadmin phù hợp với phiên bản php đang cài (của mình là 7.2). [Nếu cài MariaDB thì xem lại bài trước](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))
+- Link hướng dẫn cài phpadmin [http://www.configserverfirewall.com/linux-tutorials/install-phpmyadmin-centos-7/]()
+- Nếu không cài được thì ta sẽ cài MariaDB và import file .sql lên DB từ command
   + systemctl start mariadb
   + mysql -u root -p
   + CREATE DATABASE mynewdatabase;
