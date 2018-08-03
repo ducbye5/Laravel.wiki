@@ -1,1 +1,44 @@
-a
+- Ở đây mình đề cập đến các hàm dùng sẵn trong laravel. Đó là những hàm chạy toàn project mà bạn có thể gọi từ bất kì đâu
+- Tất cả chúng đều [ở đây](https://laravel.com/docs/5.6/helpers)
+- Sau đây mình sẽ hướng dẫn các bạn tự tạo những hàm như thế
+ + tạo thư mục Helper trong app
+ + tạo 1 file tên là start.php
+ + chạy php artisan make:auth với php artisan migrate để sử dụng login
+ + Trong file start.php có đoạn code sau 
+
+        <?php
+        namespace App\Helper;
+        class start
+        {
+	        public static function String($string)
+	        {
+		      return $string;
+	        }
+        }
+
+ + chúng ta sẽ tạo service provider trong cấu hình Laravel và tạo một bí danh để sử dụng helper bằng lệnh sau *php artisan make:provider helperServiceProvider*
+ + truy cập *app/Providers* mở file vừa tạo. Trong function *register()* hãy thêm đoạn code sau
+
+        public function register()
+        {
+            require_once app_path() . '/helper/start.php';
+        }
+
+ + Tiếp theo, chúng ta cần thông báo cho Laravel về service provider của chúng ta để nó có thể nạp nó trong quá trình khởi động. Hãy mở config/app.php và thêm các mục sau đây vào cuối mảng providers
+
+        App\Providers\StartServiceProvider::class,
+
+ + Để sử dụng helper của chúng ta theo một cách thuận tiện, chúng ta cũng có thể tạo ra một bí danh. Vì vậy, chúng ta hãy làm điều đó bằng cách thêm mục sau đây vào cuối mảng aliases trong cùng một tập tin
+
+        'Start' => App\Helpers\start::class,
+
+ + Sau đó các bạn vào HomeController thêm thư viện *use App\helper\start;*. Tại function home() thì sửa lại như sau 
+
+        public function index()
+        {
+            $string  = Start::String('xin chào');
+            return view('home',['str'=>$string]);
+        }
+
+ + Sau đó vào home.blade.php và thêm đoạn *{{ $str }}* vào đâu đó để hiển thị nó ra.Vậy là đã hoàn tất rồi đó
+- [link tham khảo](https://code.tutsplus.com/vi/tutorials/how-to-create-a-laravel-helper--cms-28537)
