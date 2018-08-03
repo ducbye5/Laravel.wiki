@@ -43,3 +43,35 @@
  + Sau đó vào home.blade.php và thêm đoạn *{{ $str }}* vào đâu đó để hiển thị nó ra.Vậy là đã hoàn tất rồi đó
 - [link tham khảo](https://code.tutsplus.com/vi/tutorials/how-to-create-a-laravel-helper--cms-28537)
 - Bên trên là 1 kiểu như Facades DB. Bây giờ mình sẽ hướng dẫn làm kiểu như hàm dd() mà bạn có thể gọi ở bất kì đâu
+ + trong *app/helper* tạo file *finish.php* với nội dung sau 
+
+        <?php
+ 
+        if(function_exists('Integer'))
+        {
+	    function Integer($int = 1)
+	    {
+		return $int;
+	    }
+        }
+
+ + trong composer.json  thêm đoạn code để autoload cái file  vừa tạo  ở *autoload*
+
+        "autoload": {
+            "files":[
+                "app/helper/finish.php"
+            ],
+            "classmap": [
+                "database/seeds",
+                "database/factories"
+            ],
+            "psr-4": {
+                "App\\": "app/"
+            }
+        },
+
+ + Sau đó chạy lệnh composer dump-autoload . check xem trong vendor/composer/autoload_files.php đã có cái file mà mình mới thêm vào autoload chưa. nó sẽ ntn 
+
+        '58bf0df2896fa5308c6c4607961f0aed' => $baseDir . '/app/helper/finish.php', 
+ 
+ + Vào home.blade.php viết thêm đoạn hiển thị sau vào đâu đó {{ Integer(3) }}. thế là thành công dồi đó
