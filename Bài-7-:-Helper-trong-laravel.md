@@ -1,4 +1,4 @@
-- Ở đây mình đề cập đến các hàm dùng sẵn trong laravel. Đó là những hàm chạy toàn project mà bạn có thể gọi từ bất kì đâu
+- Ở đây mình đề cập đến các hàm dùng sẵn trong laravel như array,route,... điển hình là cái hay dùng là *dd()*
 - Tất cả chúng đều [ở đây](https://laravel.com/docs/5.6/helpers)
 - Sau đây mình sẽ hướng dẫn các bạn tự tạo những hàm như thế
  + tạo thư mục Helper trong app
@@ -32,7 +32,7 @@
 
         'Start' => App\Helpers\start::class,
 
- + Sau đó các bạn vào HomeController thêm thư viện *use App\helper\start;*. Tại function home() thì sửa lại như sau 
+ + Sau đó các bạn vào HomeController thêm thư viện *use App\helper\start;*( lí do phải khai báo thư viện vì chúng ta ko khai báo chạy autoload hàm này ở composer.json). Tại function home() thì sửa lại như sau 
 
         public function index()
         {
