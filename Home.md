@@ -7,7 +7,7 @@
 - [Bài 5 : Form validation của laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5-:-Form-validation-c%E1%BB%A7a-laravel)
 - [Bài 6 : Language trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-6-:-Language-trong-laravel)
 - [Bài 7 : Helper trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-7-:-Helper-trong-laravel)
-- [Bài 8 :]()
+- [Bài 8 : Phân quyền trong laravel với Gates,Policy](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-8-:-Ph%C3%A2n-quy%E1%BB%81n-trong-laravel-v%E1%BB%9Bi-Gates,Policy)
 - [Bài 9 :]()
 - [Bài 10.1 : PHPUnit,UnitTest trong Laravel (Phần 1)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.1-:--PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-1))
 - [Bài 10.2 : PHPUnit,UnitTest trong Laravel (Phần 2)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.2-:-PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-2))
