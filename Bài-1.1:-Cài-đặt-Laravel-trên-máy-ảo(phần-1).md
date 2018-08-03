@@ -1,4 +1,4 @@
-# Set up Laravel trực tiếp trên máy ảo. Trường hợp sử dụng vagrant thì xem bài 6
+# Set up Laravel trực tiếp trên máy ảo. Trường hợp sử dụng vagrant thì xem bài 1.2
 
 
 Bước 1 : Cài đặt Vitualbox
