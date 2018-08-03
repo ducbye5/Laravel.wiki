@@ -1,6 +1,6 @@
 - Ở đây mình đề cập đến các hàm dùng sẵn trong laravel như array,route,... điển hình là cái hay dùng là *dd()*
 - Tất cả chúng đều [ở đây](https://laravel.com/docs/5.6/helpers)
-- Sau đây mình sẽ hướng dẫn các bạn tự tạo những hàm như thế
+- Sau đây mình sẽ hướng dẫn các bạn tự tạo những hàm như thế. Trước hết mình sẽ hướng dẫn các bạn làm 1 cái như Facades DB
  + tạo thư mục Helper trong app
  + tạo 1 file tên là start.php
  + chạy php artisan make:auth với php artisan migrate để sử dụng login
@@ -32,7 +32,7 @@
 
         'Start' => App\Helpers\start::class,
 
- + Sau đó các bạn vào HomeController thêm thư viện *use App\helper\start;*( lí do phải khai báo thư viện vì chúng ta ko khai báo chạy autoload hàm này ở composer.json). Tại function home() thì sửa lại như sau 
+ + Sau đó các bạn vào HomeController thêm thư viện *use App\helper\start;*. Tại function home() thì sửa lại như sau 
 
         public function index()
         {
@@ -42,3 +42,4 @@
 
  + Sau đó vào home.blade.php và thêm đoạn *{{ $str }}* vào đâu đó để hiển thị nó ra.Vậy là đã hoàn tất rồi đó
 - [link tham khảo](https://code.tutsplus.com/vi/tutorials/how-to-create-a-laravel-helper--cms-28537)
+- Bên trên là 1 kiểu như Facades DB. Bây giờ mình sẽ hướng dẫn làm kiểu như hàm dd() mà bạn có thể gọi ở bất kì đâu
