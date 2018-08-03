@@ -1,2 +1,7 @@
-1. Series lần lượt như sau 
+# Series lần lượt như sau 
+- [Bài 1]()
+- [Bài 1]()
+- [Bài 1]()
+- [Bài 1]()
+- [Bài 1]()
 - [Bài 1]()
