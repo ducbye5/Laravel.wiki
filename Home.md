@@ -8,3 +8,6 @@
 - PHP 7.2
 - Laravel 5.6
 - Bootstrap 4
+
+4. Series lần lượt như sau 
+- [Bài 1]()
