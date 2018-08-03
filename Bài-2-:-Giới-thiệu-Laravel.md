@@ -4,7 +4,7 @@
 
 3. Thông tin chung 👍 
 
-- Last Edit : 18/7/2018
+- Last Edit : 3/8/2018
 - PHP 7.2
 - Laravel 5.6
 - Bootstrap 4
