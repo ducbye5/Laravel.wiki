@@ -1,1 +1,1 @@
-a
+[link](https://allaravel.com/laravel-tutorials/phan-quyen-nguoi-dung-voi-laravel-authorization/)
