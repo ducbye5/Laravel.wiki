@@ -40,7 +40,7 @@
             return view('home');
         }
 
-- Đăng nhập và check trong public xem có file Noti.txt vừa được tạo không
+- Đăng nhập và check trong public xem có file Noti.txt vừa được tạo  và nội dung trong đó là 'Đăng nhập thành công'. Bạn có thể tùy biến nhiều kiểu như gửi mail hay 1 tác vụ gì khác
 
 
 ## Tài liệu tham khảo
