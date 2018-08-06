@@ -5,20 +5,6 @@
 
         'default' => env('CACHE_DRIVER', 'database'),
 
-- Chạy lệnh *php artisan make:model Cache -m* để tạo model *Cache* và migration
-- Sửa lại function up() như sau 
-
-        public function up()
-        {
-            Schema::create('caches', function (Blueprint $table) {
-                $table->string('key')->unique();
-                $table->text('value');
-                $table->integer('expiration');
-            });
-        }
-
-- Chạy *php artisan migrate*
-
 ## Sử dụng
 
 - Để sử dụng thì khai báo thư viện *use Cache;*
@@ -42,3 +28,24 @@
  + tạo : Cache::tags(['people', 'artists'])->put('John', $john, $timeout);
  + lấy dữ liệu : Cache::tags(['people', 'artists'])->get('John', $john, $timeout);
  + xóa : Cache::tags(['people', 'artists'])->flush(); xóa cache có cả 2 tag hoặc 1 trong 2 tag
+
+## Demo
+
+- tạo project laravel ,tạo csdl , chạy auth , đăng kí 1 tài khoản admin
+- Trong route/web.php thêm như sau để test 
+
+        Event::listen('illuminate.query',function($query){
+            var_dump($query);
+        });
+        //route 1
+        Route::get('/tableUser',function(){
+	      return Cache::rememberForever('User',function(){
+                 return DB::table('users')->get();
+              });
+        });
+        //route 2
+        Route::get('/User',function(){
+	      return Cache::get('User','chưa có gì trong cache');
+        });
+
+- Chạy cái route 2 trước. Sau đó chạy route 1 . Cuối cùng chạy lại route 2
