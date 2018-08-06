@@ -1,3 +1,48 @@
+## Event & listener hoạt động như thế nào
+
+- Được gọi sau khi thực hiện xong 1 tác vụ nào đó. Ví dụ admin delete 1 bài post của bạn thì sau khi họ xóa thì sẽ bắn 1 thông báo tới email của bạn.
+
+## Tạo Event
+
+- Đăng kí event và listener trong *app\Providers\EventServiceProvider*
+
+        protected $listen = [
+                'App\Events\backend\NewsEvent' => [
+                    'App\Listeners\backend\CreateNoteAfterLogin',
+                ],
+        ];
+
+- Chạy đoạn lệnh sau *php artisan event:generate*
+- Mở file *NewsEvent.php* trong *app\Events\backend* và sửa lại contruct() như sau
+
+        public function __construct($data)
+        {
+            $this->data = $data;
+        }
+
+- Mở file *CreateNoteAfterLogin.php* trong *App\Listeners\backend* khai báo thư viện *use File* và  sửa lại function handle() như sau
+
+         public function handle(NewsEvent $event)
+         {
+            $array = $event->data;
+            $filename = $array['title'].'.txt';
+            $noti = $array['noti'];
+            File::put($filename,$noti);
+            return true;
+         }
+
+- Trong HomeController thì khái báo sử dụng event *use Event;use App\Events\backend\NewsEvent;* và sửa lại function index() như sau
+
+        public function index()
+        {
+            $data = ['title'=>'Noti','noti'=>'Đăng nhập thành công'];
+            event(new NewsEvent($data));
+            return view('home');
+        }
+
+- Đăng nhập và check trong public xem có file Noti.txt vừa được tạo không
+
+
 ## Tài liệu tham khảo
 
 - [link 1](https://laravel.com/docs/5.6/events)
