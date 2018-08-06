@@ -41,6 +41,13 @@
         }
 
 - Đăng nhập và check trong public xem có file Noti.txt vừa được tạo  và nội dung trong đó là 'Đăng nhập thành công'. Bạn có thể tùy biến nhiều kiểu như gửi mail hay 1 tác vụ gì khác
+- Nên đưa các xử lí của mình vào hàng đợi Queue. Ví dụ bạn gửi mail để thông báo thì quá trình gửi mail có thể sẽ mất thời gian vì vậy để ko khiến người dùng đợi gửi mail xong mới được thực hiện tác vụ khác thì nên cho các xử lí ở listener vào hàng đợi.
+
+        use Illuminate\Contracts\Queue\ShouldQueue;
+        class CreateNoteAfterLogin implements ShouldQueue
+        {
+           //Do something
+        }
 
 
 ## Tài liệu tham khảo
