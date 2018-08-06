@@ -35,9 +35,18 @@
 
         public function index()
         {
-            $data = ['title'=>'Noti','noti'=>'Đăng nhập thành công'];
-            event(new NewsEvent($data));
-            return view('home');
+            try
+            {
+                $array = $event->data;
+                $filename = $array['title'].'.txt';
+                $noti = $array['noti'];
+                File::put($filename,$noti);
+                return true;
+            }catch(\Exception $e)
+            {
+                \Log::error($e->getMessage());
+                return false;
+            }
         }
 
 - Đăng nhập và check trong public xem có file Noti.txt vừa được tạo  và nội dung trong đó là 'Đăng nhập thành công'. Bạn có thể tùy biến nhiều kiểu như gửi mail hay 1 tác vụ gì khác
