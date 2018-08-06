@@ -30,8 +30,15 @@
  + Cache::forever('key',$value) : lưu vĩnh viễn
 - Lấy dữ liệu từ cache 'key'
  + Cache::get('key',$default) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về $default
- + Cache::remember('key',$timeout,function(){return 'oke';}) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về giá trị từ function và lưu nó vào cache với tên là 'key'
+ + Cache::remember('key',$timeout,function(){return 'oke';}) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về giá trị từ function và lưu nó vào cache với tên là 'key' với thời gian tồn tại là $timeout
+ + Cache::rememberForever('key',function(){return 'oke';}) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về giá trị từ function và lưu nó vào cache với tên là 'key' và tồn tại vĩnh viễn
  + Cache::pull('key') : Lấy giá trị xong xóa luôn cache 'key'. Trong trường hợp ko tồn tại sẽ trả về null
 - Xóa dữ liệu cache 'key'
  + Cache::forget('key')
  + Cache::flush() : hàm này sẽ xóa toàn bộ hệ thông cache
+- Sử dụng function cache()
+ + $value = cache(['key' => 'value'], $timeout);
+-Cache tags
+ + tạo : Cache::tags(['people', 'artists'])->put('John', $john, $timeout);
+ + lấy dữ liệu : Cache::tags(['people', 'artists'])->get('John', $john, $timeout);
+ + xóa : Cache::tags(['people', 'artists'])->flush(); xóa cache có cả 2 tag hoặc 1 trong 2 tag
