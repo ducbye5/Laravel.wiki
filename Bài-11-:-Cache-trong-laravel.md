@@ -30,7 +30,7 @@
  + Cache::forever('key',$value) : lưu vĩnh viễn
 - Lấy dữ liệu từ cache 'key'
  + Cache::get('key',$default) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về $default
- + Cache::remember('key',$timeout,function(){return 'oke';}) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về giá trị từ function và lưu nó vào cache với tên là 'key'
+ + Cache::remember('key',function(){return 'oke';}) : lấy dữ liệu cache có tên là 'key'.Trong trường hợp ko có cache đó thì sẽ trả về giá trị từ function và lưu nó vào cache với tên là 'key'
  + Cache::pull('key') : Lấy giá trị xong xóa luôn cache 'key'. Trong trường hợp ko tồn tại sẽ trả về null
 - Xóa dữ liệu cache 'key'
  + Cache::forget('key')
