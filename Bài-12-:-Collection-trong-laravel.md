@@ -1,0 +1,1 @@
+- [Mọi hàm đọc ở đây](https://laravel.com/docs/5.6/collections)
