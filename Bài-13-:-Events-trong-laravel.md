@@ -46,3 +46,4 @@
 ## Tài liệu tham khảo
 
 - [link 1](https://laravel.com/docs/5.6/events)
+- [link 2](https://viblo.asia/p/event-trong-laravel-YWOZryYrKQ0)
