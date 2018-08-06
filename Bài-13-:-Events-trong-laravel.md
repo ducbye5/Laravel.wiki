@@ -57,6 +57,8 @@
            //Do something
         }
 
+- Cấu hình Queue bạn có thể xem thêm ở [Bài 14](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-14-:-Queue-trong-laravel)
+
 
 ## Tài liệu tham khảo
 
