@@ -53,6 +53,7 @@
         use Illuminate\Contracts\Queue\ShouldQueue;
         class CreateNoteAfterLogin implements ShouldQueue
         {
+           use InteractsWithQueue;
            //Do something
         }
 
