@@ -12,7 +12,7 @@
 - [Bài 10.1 : PHPUnit,UnitTest trong Laravel (Phần 1)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.1-:--PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-1))
 - [Bài 10.2 : PHPUnit,UnitTest trong Laravel (Phần 2)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.2-:-PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-2))
 - [Bài 11 : Cache trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-11-:-Cache-trong-laravel)
-- [Bài 12 :]()
+- [Bài 12 : Collection trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-12-:-Collection-trong-laravel)
 - [Bài 13 :]()
 - [Bài 14 :]()
 - [Bài 15 : Realtime trong laravel (ứng dụng chat)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-15-:-Realtime-trong-laravel-(%E1%BB%A9ng-d%E1%BB%A5ng-chat))
