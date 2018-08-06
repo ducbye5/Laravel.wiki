@@ -24,17 +24,6 @@
 
          public function handle(NewsEvent $event)
          {
-            $array = $event->data;
-            $filename = $array['title'].'.txt';
-            $noti = $array['noti'];
-            File::put($filename,$noti);
-            return true;
-         }
-
-- Trong HomeController thì khái báo sử dụng event *use Event;use App\Events\backend\NewsEvent;* và sửa lại function index() như sau
-
-        public function index()
-        {
             try
             {
                 $array = $event->data;
@@ -47,6 +36,15 @@
                 \Log::error($e->getMessage());
                 return false;
             }
+         }
+
+- Trong HomeController thì khái báo sử dụng event *use Event;use App\Events\backend\NewsEvent;* và sửa lại function index() như sau
+
+        public function index()
+        {
+            $data = ['title'=>'Noti','noti'=>'Đăng nhập thành công'];
+            event(new NewsEvent($data));
+            return view('home');
         }
 
 - Đăng nhập và check trong public xem có file Noti.txt vừa được tạo  và nội dung trong đó là 'Đăng nhập thành công'. Bạn có thể tùy biến nhiều kiểu như gửi mail hay 1 tác vụ gì khác
