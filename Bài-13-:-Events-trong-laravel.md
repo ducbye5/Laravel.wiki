@@ -12,6 +12,7 @@
                 ],
         ];
 
+- Một event có thể có nhiều listener vì vậy bạn có thể khai báo nhiều listener trong 1 event
 - Chạy đoạn lệnh sau *php artisan event:generate*
 - Mở file *NewsEvent.php* trong *app\Events\backend* và sửa lại contruct() như sau
 
