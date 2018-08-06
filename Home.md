@@ -11,7 +11,7 @@
 - [Bài 9 : Eloquent ORM và Facades trong laravel(xây dựng chức năng add post)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-9-:-Eloquent-ORM-v%C3%A0-Facades-trong-laravel(x%C3%A2y-d%E1%BB%B1ng-ch%E1%BB%A9c-n%C4%83ng-add-post))
 - [Bài 10.1 : PHPUnit,UnitTest trong Laravel (Phần 1)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.1-:--PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-1))
 - [Bài 10.2 : PHPUnit,UnitTest trong Laravel (Phần 2)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-10.2-:-PHPUnit,UnitTest-trong-Laravel-(Ph%E1%BA%A7n-2))
-- [Bài 11 :]()
+- [Bài 11 : Cache trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-11-:-Cache-trong-laravel)
 - [Bài 12 :]()
 - [Bài 13 :]()
 - [Bài 14 :]()
