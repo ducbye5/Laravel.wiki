@@ -22,9 +22,9 @@
 
 ***Function***
 
-- Small : function nên nhỏ ko nên có độ dài vượt quá khoảng 20 dòng (cái này tùy từng người)
+- Small 
 - Blocks And Indenting
-- Do One Thing : Mỗi function chỉ nên đảm nhận 1 nhiệm vụ
+- Do One Thing 
 - One Level of Abstraction per Function
 - Reading Code from Top to Bottom: The Stepdown Rule
 - Switch Statements
