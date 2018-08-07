@@ -36,3 +36,7 @@
 - Thực hiện đăng kí và login để xem kết quả
 
 ***Các bạn có thể tùy biến nhiều kiểu khác tùy tính chất project. Hiện tại code bên trên mới là đăng kí trong admin vậy nếu các bạn có chức năng login của thành viên ngoài site chính thì sao. Dưới đây mình sẽ hướng dẫn làm mutiAuth***
+
+### Tài liệu tham khảo 
+
+- [link 1](https://medium.com/@shuvosutradhar/laravel-5-6-multi-auth-d6641dd2d6e2)
