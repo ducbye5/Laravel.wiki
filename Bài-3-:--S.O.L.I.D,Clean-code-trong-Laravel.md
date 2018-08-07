@@ -14,7 +14,7 @@
 
 ***Biến***
 
-- Use Intention-Revealing Names : Đặt tên có nghĩa(rất khó)
+- Use Intention-Revealing Names : Đặt tên có nghĩa
 - Avoid Disinformation : Tránh sai lệch nghĩa
 - Make Meaningful Distinctions : Tạo được sự khác biệt về ý nghĩa 
 - Pick One Word per Concept : Đồng nhất
