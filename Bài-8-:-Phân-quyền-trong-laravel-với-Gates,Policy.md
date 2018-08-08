@@ -48,6 +48,83 @@
         });
 
 - chạy *php artisan migrate*
+- Trong *app/User.php*  thêm đoạn code sau
+
+       public function roles()
+       {
+          return $this->belongsToMany(Role::class, 'role_users');
+        }
+
+        /**
+        * Checks if User has access to $permissions.
+        */
+        public function hasAccess(array $permissions) : bool
+        {
+           // check if the permission is available in any role
+           foreach ($this->roles as $role) {
+              if($role->hasAccess($permissions)) {
+                return true;
+              }
+           }
+         return false;
+        }
+
+        /**
+        * Checks if the user belongs to role.
+        */
+        public function inRole(string $roleSlug)
+        {
+          return $this->roles()->where('slug', $roleSlug)->count() == 1;
+        }
+
+- Trong *app/role.php* thêm như sau
+
+        protected $fillable = [
+          'name', 'slug', 'permissions',
+        ];
+        protected $casts = [
+          'permissions' => 'array',
+        ];
+
+        public function users()
+        {
+           return $this->belongsToMany(User::class, 'role_users');
+        }
+
+        public function hasAccess(array $permissions) : bool
+        {
+           foreach ($permissions as $permission) {
+              if ($this->hasPermission($permission))
+                  return true;
+           }
+         return false;
+        }
+
+        private function hasPermission(string $permission) : bool
+        {
+           return $this->permissions[$permission] ?? false;
+        }
+
+- Trong *app/post.php* thêm như sau 
+
+        protected $fillable = [
+          'title', 'slug', 'body', 'user_id'
+        ];
+
+        public function owner()
+        {
+           return $this->belongsTo(User::class);
+        }
+
+        public function scopePublished($query)
+        {
+           return $query->where('published', true);
+        }
+
+        public function scopeUnpublished($query)
+        {
+           return $query->where('published', false);
+        }
 
 # Tài liệu tham khảo
 
