@@ -126,6 +126,16 @@
            return $query->where('published', false);
         }
 
+- tạo các file seeding để add dữ liệu 
+
+  + php artisan make:seeder RolesSeeder
+
+  + php artisan make:seeder UsersSeeder
+
+  + php artisan make:seeder PostsSeeder
+
+- 
+
 # Tài liệu tham khảo
 
 - [link](https://allaravel.com/laravel-tutorials/phan-quyen-nguoi-dung-voi-laravel-authorization/)
