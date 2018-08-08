@@ -17,7 +17,7 @@
 - [Bài 14 : Queue trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-14-:-Queue-trong-laravel)
 - [Bài 15 : Mail trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-15-:-Mail-trong-laravel)
 - [Bài 16 : Excel trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-16-:-Excel-trong-laravel)
-- [Bài 17 :]()
+- [Bài 17 : Notifications trong laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-17-:-Notifications-trong-laravel)
 - [Bài 18 :]()
 - [Bài 19 : Realtime trong laravel (ứng dụng chat)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-19-:-Realtime-trong-laravel-(%E1%BB%A9ng-d%E1%BB%A5ng-chat))
 - [Bài 20 : Tối ưu code trong Laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-20-:-T%E1%BB%91i-%C6%B0u-code-trong-Laravel)
