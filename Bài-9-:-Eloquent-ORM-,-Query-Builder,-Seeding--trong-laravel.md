@@ -1,1 +1,18 @@
-a
+# Query Builder
+
+# Seeding
+
+# Eloquent ORM
+
+### Relationships
+
+- [Tài liệu tham khảo](https://viblo.asia/p/eloquent-relationships-in-laravel-53-chap-1-rQOvPNlyeYj)
+- [Tài liệu tham khảo](https://toidicode.com/cac-moi-quan-he-relationships-trong-eloquent-14.html)
+
+### Mutators
+
+- [Tài liệu tham khảo](https://viblo.asia/p/accessors-va-mutators-trong-laravel-53-rNkKxxjBKlm)
+
+### API Resources
+
+- [Tài liệu tham khảo](https://viblo.asia/p/xay-dung-apis-bang-laravel-voi-eloquent-api-resources-m68Z0wQ9KkG)
