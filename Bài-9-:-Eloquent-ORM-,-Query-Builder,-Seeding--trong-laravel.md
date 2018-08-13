@@ -16,3 +16,7 @@
 ### API Resources
 
 - [Tài liệu tham khảo](https://viblo.asia/p/xay-dung-apis-bang-laravel-voi-eloquent-api-resources-m68Z0wQ9KkG)
+
+# Tài liệu tham khảo
+
+- [link 1](https://viblo.asia/p/so-sanh-giua-eloquent-orm-va-querybuilder-trong-laravel-maGK7MG9lj2)
