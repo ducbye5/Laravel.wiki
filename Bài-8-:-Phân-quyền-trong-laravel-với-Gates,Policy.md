@@ -134,7 +134,7 @@
 
   + php artisan make:seeder PostsSeeder
 
-- 
+- Nhập dữ liệu cho các bảng trong csdl
 
 # Tài liệu tham khảo
 
