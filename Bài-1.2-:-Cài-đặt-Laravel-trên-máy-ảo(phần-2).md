@@ -16,7 +16,7 @@ Bước 3 : Cài đặt môi trường. Tham khảo bài trước
 - su -  . Nhập pass là vagrant
 - php
 - apache or ngix
-- mariaDB
+- mariaDB or phpadmin theo hướng dẫn ở dưới
 
 Bước 4 : Share folder project giữa máy ảo và máy thật
 
