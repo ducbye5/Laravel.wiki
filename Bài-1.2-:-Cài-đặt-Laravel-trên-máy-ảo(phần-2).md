@@ -48,7 +48,7 @@ Bước 6 : Share gói môi trường vừa cài cho máy khác
 - vagrant init
 - vagrant up
 
-*Cấu hình lại đường dẫn project . Xem lại từ [Bài 1.1](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-5:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))*
+*Cấu hình lại đường dẫn project . Xem lại từ [Bài 1.1](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-1.1-:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))*
   
 
 
