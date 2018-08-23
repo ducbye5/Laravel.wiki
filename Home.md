@@ -1,3 +1,7 @@
+# Tài liệu về Laravel 5.7
+
+- [link](https://vinga.ooo/laravel/co-gi-moi-de-cho-doi-o-laravel-5-7/)
+
 # Series lần lượt như sau 
 - [Bài 1.1 : Cài đặt Laravel trên máy ảo(phần 1)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-1.1-:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))
 - [Bài 1.2 : Cài đặt Laravel trên máy ảo(phần 2)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-1.2-:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-2))
