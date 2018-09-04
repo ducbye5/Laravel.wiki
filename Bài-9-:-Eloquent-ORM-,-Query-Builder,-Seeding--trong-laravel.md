@@ -20,3 +20,4 @@
 # Tài liệu tham khảo
 
 - [link 1](https://viblo.asia/p/so-sanh-giua-eloquent-orm-va-querybuilder-trong-laravel-maGK7MG9lj2)
+- [DB::transaction](https://kipalog.com/posts/DB-Transaction)
