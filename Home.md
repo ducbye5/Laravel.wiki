@@ -5,6 +5,7 @@
 - [noti error](https://chungnguyen.xyz/posts/laravel-5-7-cai-thien-thong-bao-loi)
 - [url](https://chungnguyen.xyz/posts/laravel-5-7-callable-action-urls)
 - [resource](https://chungnguyen.xyz/posts/laravel-5-7-thay-doi-cau-truc-thu-muc-resources)
+- [CRUD](https://itsolutionstuff.com/post/laravel-57-crud-create-read-update-delete-tutorial-example-example.html)
 
 # Series lần lượt như sau 
 - [Bài 1.1 : Cài đặt Laravel trên máy ảo(phần 1)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-1.1-:-C%C3%A0i-%C4%91%E1%BA%B7t-Laravel-tr%C3%AAn-m%C3%A1y-%E1%BA%A3o(ph%E1%BA%A7n-1))
