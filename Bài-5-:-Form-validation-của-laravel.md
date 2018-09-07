@@ -30,3 +30,5 @@
 - Tài liệu tham khảo 
 
   + [link](https://viblo.asia/p/validation-trong-laravel-p1-Ljy5VxgVZra)
+
+  + [link](https://laravel.com/docs/5.5/validation#available-validation-rules)
