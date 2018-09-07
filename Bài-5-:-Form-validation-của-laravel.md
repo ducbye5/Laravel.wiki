@@ -27,3 +27,6 @@
 
       public function updateCorp(FormRequest $request){}
 
+- Tài liệu tham khảo 
+
+  + [link](https://viblo.asia/p/validation-trong-laravel-p1-Ljy5VxgVZra)
