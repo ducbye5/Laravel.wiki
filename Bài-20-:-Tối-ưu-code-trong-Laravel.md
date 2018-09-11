@@ -2,4 +2,6 @@
 
 [Link 2](https://viblo.asia/p/toi-uu-lai-code-laravel-cua-chinh-minh-eW65GwGJ5DO)
 
-[link 3](https://laravel-news.com/eloquent-tips-tricks)
+[Link 3](https://laravel-news.com/eloquent-tips-tricks)
+
+[Link 4](https://viblo.asia/p/cac-convention-thuong-gap-khi-moi-bat-dau-training-php-tai-framgia-bJzKmgq6l9N)
