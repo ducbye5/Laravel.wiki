@@ -1,1 +1,1 @@
-a
+- [mail](https://code.tutsplus.com/vi/tutorials/how-to-send-emails-in-laravel--cms-30046)
