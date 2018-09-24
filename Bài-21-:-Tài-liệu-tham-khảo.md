@@ -9,3 +9,7 @@
 - [image](https://viblo.asia/p/laravel-xu-ly-anh-voi-package-imageintervention-phan-1-m68Z080NZkG)
 
 - [paypal](https://quickadminpanel.com/blog/paypal-payments-in-laravel-the-ultimate-guide/)
+
+- [login with face,google,..](https://viblo.asia/p/dang-nhap-mang-xa-hoi-voi-laravel-socialite-3P0lPm2n5ox)
+
+- [SEO-sitemap](https://viblo.asia/p/tim-hieu-sitemap-tao-sitemap-voi-laravel-gAm5ypA8ldb)
