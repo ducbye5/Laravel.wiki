@@ -3,3 +3,9 @@
 - [Qr code](http://www.kodementor.com/laravel-5-qr-code-generator/)
 
 - [Count visit](https://viblo.asia/p/theo-doi-so-luong-truy-cap-vao-ung-dung-laravel-WAyK8VAnlxX)
+
+- [capcha](https://viblo.asia/p/tich-hop-invisible-recaptcha-trong-ung-dung-laravel-bJzKmkwBl9N)
+
+- [image](https://viblo.asia/p/laravel-xu-ly-anh-voi-package-imageintervention-phan-1-m68Z080NZkG)
+
+- [paypal](https://quickadminpanel.com/blog/paypal-payments-in-laravel-the-ultimate-guide/)
