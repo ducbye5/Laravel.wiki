@@ -3,3 +3,5 @@
 - [link](https://viblo.asia/p/ung-dung-chat-voi-laravel-redis-va-socketio-7rVRqp2qv4bP)
 
 - [link](https://movor.io/article/simple-chat-app-using-laravel-echo-redis-and-socketio)
+
+- [video](https://www.youtube.com/watch?v=iYT6CHJ6JdQ)
