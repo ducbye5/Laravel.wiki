@@ -21,3 +21,4 @@
 
 - [link 1](https://viblo.asia/p/so-sanh-giua-eloquent-orm-va-querybuilder-trong-laravel-maGK7MG9lj2)
 - [DB::transaction](https://kipalog.com/posts/DB-Transaction)
+- [link 2](https://viblo.asia/p/20-laravel-eloquent-tips-and-tricks-E375zR625GW)
