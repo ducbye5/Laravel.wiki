@@ -37,3 +37,5 @@
 - [SEO-sitemap](https://viblo.asia/p/tim-hieu-sitemap-tao-sitemap-voi-laravel-gAm5ypA8ldb)
 
 - [SEO-slug](https://viblo.asia/p/cach-tao-url-than-thien-voi-seo-trong-laravel-DKBvdaPVGdX)
+
+- [SEO](https://viblo.asia/p/6-thu-nghiem-ve-seo-ban-nen-thu-RQqKLvP0l7z)
