@@ -39,3 +39,5 @@
 - [SEO-slug](https://viblo.asia/p/cach-tao-url-than-thien-voi-seo-trong-laravel-DKBvdaPVGdX)
 
 - [SEO](https://viblo.asia/p/6-thu-nghiem-ve-seo-ban-nen-thu-RQqKLvP0l7z)
+
+- [SEO](https://viblo.asia/p/tim-hieu-ve-search-engine-optimization-ZabG9z6YvzY6)
