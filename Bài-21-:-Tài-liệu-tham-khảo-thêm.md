@@ -14,4 +14,6 @@
 
 - [cron job](https://appdividend.com/2018/03/01/laravel-cronjob-scheduling-tutorial/)
 
+- [helper](https://viblo.asia/p/5-laravel-helpers-huu-ich-doi-voi-ban-RnB5pNG6ZPG)
+
 - [SEO-sitemap](https://viblo.asia/p/tim-hieu-sitemap-tao-sitemap-voi-laravel-gAm5ypA8ldb)
