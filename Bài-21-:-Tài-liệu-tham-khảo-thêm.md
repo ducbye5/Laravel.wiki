@@ -10,13 +10,15 @@
 
 - [paypal](https://quickadminpanel.com/blog/paypal-payments-in-laravel-the-ultimate-guide/)
 
-- [login with face,google,..](https://viblo.asia/p/dang-nhap-mang-xa-hoi-voi-laravel-socialite-3P0lPm2n5ox)
+- login with face,google,..
+
+  + [link 1](https://viblo.asia/p/dang-nhap-mang-xa-hoi-voi-laravel-socialite-3P0lPm2n5ox)
+
+  + [link 2](http://www.kodementor.com/social-login-in-laravel-using-socialite/)
 
 - [cron job](https://appdividend.com/2018/03/01/laravel-cronjob-scheduling-tutorial/)
 
 - [helper](https://viblo.asia/p/5-laravel-helpers-huu-ich-doi-voi-ban-RnB5pNG6ZPG)
-
-- [social](http://www.kodementor.com/social-login-in-laravel-using-socialite/)
 
 - [route](https://github.com/petehouston/laravel-docs-vn)
 
