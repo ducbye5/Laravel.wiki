@@ -2,6 +2,8 @@
 
 # Seeding
 
+- [fake data](https://viblo.asia/p/tim-hieu-ve-seeder-trong-laravel-bWrZn1MmKxw)
+
 # Eloquent ORM
 
 ### Relationships
