@@ -8,8 +8,3 @@
 - PHP 7.2
 - Laravel 5.6
 - Bootstrap 4
-
-4. Tài liệu tham khảo chung
-
-- [1](http://www.kodementor.com/social-login-in-laravel-using-socialite/)
-- [route](https://github.com/petehouston/laravel-docs-vn/blob/master/routing.md)
