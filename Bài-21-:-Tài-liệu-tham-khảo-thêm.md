@@ -16,6 +16,16 @@
 
 - [helper](https://viblo.asia/p/5-laravel-helpers-huu-ich-doi-voi-ban-RnB5pNG6ZPG)
 
+- Design pattern
+
+  + [Adapter](https://viblo.asia/p/php-design-pattern-adapter-gAm5yqkw5db)
+
+  + [Facade](https://viblo.asia/p/php-design-pattern-facade-Eb85og9j52G)
+
+  + [Abstract Factory](https://viblo.asia/p/php-design-pattern-abstract-factory-Do754jw3ZM6)
+
+  + [Factory Method](https://viblo.asia/p/php-design-pattern-factory-method-E375zR9J5GW)
+
 - [SEO-sitemap](https://viblo.asia/p/tim-hieu-sitemap-tao-sitemap-voi-laravel-gAm5ypA8ldb)
 
 - [SEO-slug](https://viblo.asia/p/cach-tao-url-than-thien-voi-seo-trong-laravel-DKBvdaPVGdX)
