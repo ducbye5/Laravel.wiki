@@ -33,4 +33,4 @@
 
   + [link](https://laravel.com/docs/5.6/validation#available-validation-rules)
 
-  + [create rule](https://viblo.asia/p/custom-validation-rule-laravel-55-bJzKmWoPl9N)
+  + [create validation rule](https://viblo.asia/p/custom-validation-rule-laravel-55-bJzKmWoPl9N)
