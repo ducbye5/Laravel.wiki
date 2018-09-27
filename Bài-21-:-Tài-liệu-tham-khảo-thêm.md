@@ -20,6 +20,8 @@
 
 - [route](https://github.com/petehouston/laravel-docs-vn)
 
+- [batch(mutil update)](https://github.com/mavinoo/laravelBatch)
+
 - Design pattern
 
   + [Adapter](https://viblo.asia/p/php-design-pattern-adapter-gAm5yqkw5db)
