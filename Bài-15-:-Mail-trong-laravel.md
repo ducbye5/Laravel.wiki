@@ -1,1 +1,2 @@
 - [mail](https://code.tutsplus.com/vi/tutorials/how-to-send-emails-in-laravel--cms-30046)
+- [link](https://appdividend.com/2018/03/05/send-email-in-laravel-tutorial/#Step_1_Install_Laravel_56)
