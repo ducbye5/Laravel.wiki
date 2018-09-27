@@ -16,6 +16,10 @@
 
 - [helper](https://viblo.asia/p/5-laravel-helpers-huu-ich-doi-voi-ban-RnB5pNG6ZPG)
 
+- [social](http://www.kodementor.com/social-login-in-laravel-using-socialite/)
+
+- [route](https://github.com/petehouston/laravel-docs-vn/blob/master/routing.md)
+
 - Design pattern
 
   + [Adapter](https://viblo.asia/p/php-design-pattern-adapter-gAm5yqkw5db)
