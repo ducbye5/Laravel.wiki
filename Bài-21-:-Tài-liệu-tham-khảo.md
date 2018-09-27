@@ -12,4 +12,6 @@
 
 - [login with face,google,..](https://viblo.asia/p/dang-nhap-mang-xa-hoi-voi-laravel-socialite-3P0lPm2n5ox)
 
+- [cron job](https://appdividend.com/2018/03/01/laravel-cronjob-scheduling-tutorial/)
+
 - [SEO-sitemap](https://viblo.asia/p/tim-hieu-sitemap-tao-sitemap-voi-laravel-gAm5ypA8ldb)
