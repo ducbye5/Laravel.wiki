@@ -18,7 +18,7 @@
 
 - [social](http://www.kodementor.com/social-login-in-laravel-using-socialite/)
 
-- [route](https://github.com/petehouston/laravel-docs-vn/blob/master/routing.md)
+- [route](https://github.com/petehouston/laravel-docs-vn)
 
 - Design pattern
 
