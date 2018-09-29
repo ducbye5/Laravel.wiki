@@ -5,3 +5,5 @@
 - [link](https://movor.io/article/simple-chat-app-using-laravel-echo-redis-and-socketio)
 
 - [video](https://www.youtube.com/watch?v=iYT6CHJ6JdQ)
+
+- [video](https://www.youtube.com/watch?v=m__L4dCp_ow&index=5&list=PLzrVYRai0riS-Xvl6J2h4UMkabYJX_c9m)
