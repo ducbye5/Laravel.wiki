@@ -14,6 +14,8 @@
 
 - [elasticSearch](https://viblo.asia/p/elasticsearch-with-php-gDVK2jLvKLj)
 
+- [authentication](https://viblo.asia/p/tim-hieu-ve-authentication-trong-laravel-Ljy5VoG3Kra)
+
 - [paypal](https://quickadminpanel.com/blog/paypal-payments-in-laravel-the-ultimate-guide/)
 
 - login with face,google,..
