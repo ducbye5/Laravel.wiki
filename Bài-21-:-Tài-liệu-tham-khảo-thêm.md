@@ -8,6 +8,12 @@
 
 - [image](https://viblo.asia/p/laravel-xu-ly-anh-voi-package-imageintervention-phan-1-m68Z080NZkG)
 
+- [MongoDB](https://viblo.asia/p/laravel-with-mongodb-V3m5W1VyZO7)
+
+- [Save phonenumber](https://viblo.asia/p/van-de-luu-so-dien-thoai-trong-database-YWOZrg9PlQ0)
+
+- [elasticSearch](https://viblo.asia/p/elasticsearch-with-php-gDVK2jLvKLj)
+
 - [paypal](https://quickadminpanel.com/blog/paypal-payments-in-laravel-the-ultimate-guide/)
 
 - login with face,google,..
