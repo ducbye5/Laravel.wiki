@@ -24,3 +24,4 @@
 - [link 1](https://viblo.asia/p/so-sanh-giua-eloquent-orm-va-querybuilder-trong-laravel-maGK7MG9lj2)
 - [DB::transaction](https://kipalog.com/posts/DB-Transaction)
 - [link 2](https://viblo.asia/p/20-laravel-eloquent-tips-and-tricks-E375zR625GW)
+- [Customize query](https://murze.be/searching-models-using-a-where-like-query-in-laravel?fbclid=IwAR01FIKboQi_z1fY4hYo9Zj2wf_XKWVj1vrvpkLOSXF56s9DXBU56WC9uY0)
