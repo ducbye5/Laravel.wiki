@@ -2,6 +2,8 @@
 
 - [Request](https://viblo.asia/p/tim-hieu-laravel-p10-http-requests-BDPGNJjgGJm)
 
+- [Laravel Datatable](https://viblo.asia/p/laravel-datatables-WAyK8V1mlxX)
+
 - [Collection](https://viblo.asia/p/nhung-method-thong-dung-cua-collection-trong-laravel-ban-da-su-dung-het-chua-07LKXOzp5V4)
 
 - [Qr code](http://www.kodementor.com/laravel-5-qr-code-generator/)
