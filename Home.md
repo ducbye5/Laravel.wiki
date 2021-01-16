@@ -31,3 +31,4 @@
 - [Bài 19 : Realtime trong laravel (ứng dụng chat)](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-19-:-Realtime-trong-laravel-(%E1%BB%A9ng-d%E1%BB%A5ng-chat))
 - [Bài 20 : Tối ưu code trong Laravel](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-20-:-T%E1%BB%91i-%C6%B0u-code-trong-Laravel)
 - [Bài 21.1 : Run migration only file](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-21.1-:-Ch%E1%BA%A1y-migration-1-file)
+- [Bài 22 : Một số thông tin](https://github.com/ducbye5/Laravel/wiki/B%C3%A0i-22-:-M%E1%BB%99t-s%E1%BB%91-th%C3%B4ng-tin-kh%C3%A1c) 
