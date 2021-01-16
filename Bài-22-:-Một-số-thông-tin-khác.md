@@ -1,0 +1,1 @@
+* mutlti thread use lib plthread : [link](https://stackoverflow.com/questions/2101640/patterns-for-php-multi-processes)
