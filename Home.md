@@ -1,6 +1,6 @@
 # Tài liệu về Laravel 5.7
 
-- [link](https://vinga.ooo/laravel/co-gi-moi-de-cho-doi-o-laravel-5-7/)
+- [tất cả về laravel](https://viblo.asia/p/tap-2-cau-hinh-trong-laravel-laravel-configuration-E375zgVbKGW)
 - [verifi email](https://chungnguyen.xyz/posts/laravel-5-7-email-verification)
 - [noti error](https://chungnguyen.xyz/posts/laravel-5-7-cai-thien-thong-bao-loi)
 - [url](https://chungnguyen.xyz/posts/laravel-5-7-callable-action-urls)
